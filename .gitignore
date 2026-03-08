@@ -1,2 +1,4 @@
 mips_sim
 *.o
+.DS_Store
+.vscode
